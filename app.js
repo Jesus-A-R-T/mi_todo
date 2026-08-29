@@ -7,9 +7,17 @@ button.addEventListener("click", () => {
 
     if (task === "") return;
 
-    const li = document.createElement("li");
-    li.textContent = task;
+  const li = document.createElement("li");
+li.textContent = task;
 
-    list.appendChild(li);
+const deleteButton = document.createElement("button");
+deleteButton.textContent = "Eliminar";
+
+deleteButton.addEventListener("click", () => {
+    li.remove();
+});
+
+li.appendChild(deleteButton);
+list.appendChild(li);
     input.value = "";
 });
