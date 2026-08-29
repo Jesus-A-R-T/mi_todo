@@ -2,8 +2,18 @@ body {
     font-family: Arial, sans-serif;
     max-width: 600px;
     margin: 50px auto;
+    background-color: cornflowerblue;
 }
 
 li {
     margin: 10px 0;
+}
+
+
+input {
+    padding: 8px;
+}
+
+button {
+    padding: 8px 12px;
 }
